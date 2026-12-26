@@ -1,0 +1,16 @@
+﻿Ty_Le,Vai_Tro,Bien_Nhi_Phan,Train_Pos,Val_Pos,Train_Pos_Lop0,Train_Pos_Lop1
+4:1,Chính,Gender,126,31,55,71
+4:1,Chính,Coronary Artery Disease (CAD),8,4,7,1
+4:1,Chính,Hypothyroidism,7,2,5,2
+4:1,Chính,Hyperlipidemia,8,0,0,8
+4:1,Chính,Diabetes Mellitus (DM),33,10,12,21
+7:3,Độ nhạy,Gender,104,53,43,61
+7:3,Độ nhạy,Coronary Artery Disease (CAD),7,5,6,1
+7:3,Độ nhạy,Hypothyroidism,5,4,3,2
+7:3,Độ nhạy,Hyperlipidemia,8,0,0,8
+7:3,Độ nhạy,Diabetes Mellitus (DM),31,12,12,19
+6:4,Độ nhạy,Gender,88,69,35,53
+6:4,Độ nhạy,Coronary Artery Disease (CAD),7,5,6,1
+6:4,Độ nhạy,Hypothyroidism,5,4,3,2
+6:4,Độ nhạy,Hyperlipidemia,7,1,0,7
+6:4,Độ nhạy,Diabetes Mellitus (DM),27,16,10,17

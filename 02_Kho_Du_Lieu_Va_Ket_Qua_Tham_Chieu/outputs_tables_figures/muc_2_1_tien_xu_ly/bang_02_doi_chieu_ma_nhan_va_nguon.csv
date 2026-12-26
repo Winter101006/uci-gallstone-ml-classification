@@ -1,0 +1,3 @@
+﻿Ma_Nhan,Quy_Uoc_Lam_Viec,So_Mau,Ty_Le_Phan_Tram,Nu_Gender_1,Nam_Gender_0,CRP_Mean,CRP_Median,VitaminD_Mean,VitaminD_Median,TBFR_Mean,AST_Mean,Ghi_Chu_Doi_Chieu
+0,Mã 0 (Đối chứng theo Methods),161,50.47,67,94,0.46,0.0,24.9,25.27,26.39,23.91,"Khớp phần Methods Esen et al. (2024, Medicine 103(8), e37258): 67 nữ + 94 nam mã 0 (Abstract/UCI ghi 0=có sỏi; UCI web ghi 320 dòng do tính cả tiêu đề)"
+1,Mã 1 (Có sỏi theo Methods),158,49.53,90,68,3.27,1.29,17.83,17.0,30.19,19.41,Khớp phần Methods Esen et al. (2024): 90/157 nữ + 68/162 nam mã 1 = 158 (cùng đoạn Methods lại viết tổng 161; Abstract/UCI ghi 1=đối chứng)

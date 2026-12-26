@@ -1,0 +1,4 @@
+﻿Ty_Le,Alpha,So_Thanh_Phan,Do_Thua_SparsePCA (%),So_Bien_Khac0_Moi_Truc,V_recon_PCA5_Train (%),V_recon_PCA5_Val (%),V_recon_SparsePCA_Subspace_Train (%),V_recon_SparsePCA_Subspace_Val (%),V_recon_SparsePCA_Transform_Train (%),V_recon_SparsePCA_Transform_Val (%)
+4:1,1.0,5,62.5,"[22, 16, 6, 4, 12]",66.95,66.49,65.81,71.36,65.8,71.36
+7:3,1.0,5,65.0,"[21, 14, 6, 4, 11]",66.69,66.08,65.46,68.52,65.46,68.51
+6:4,1.0,5,63.12,"[21, 14, 7, 4, 13]",66.74,66.41,65.25,68.84,65.24,68.83

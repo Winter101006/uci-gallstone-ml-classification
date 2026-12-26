@@ -1,0 +1,4 @@
+﻿Ty_Le,Vai_Tro,Train_N,Train_Lop0,Train_Lop1,Val_N,Val_Lop0,Val_Lop1,Train_MaxAbsMean_27num,Train_MeanStd_27num,Val_MeanAbsMean_27num,Hyperlipidemia_Train_Val
+4:1,Chính,255,129,126,64,32,32,8.81e-16,1.0,0.1001,8/0
+7:3,Độ nhạy,223,113,110,96,48,48,7.41e-16,1.0,0.0939,8/0
+6:4,Độ nhạy,191,96,95,128,65,63,1.10e-15,1.0,0.1007,7/1

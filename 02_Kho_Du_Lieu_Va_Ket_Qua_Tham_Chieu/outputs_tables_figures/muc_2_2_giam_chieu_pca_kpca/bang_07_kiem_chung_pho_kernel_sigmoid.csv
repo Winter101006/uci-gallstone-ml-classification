@@ -1,0 +1,3 @@
+﻿Cau_Hinh,Gamma,Coef0,So_Tri_Rieng_Am,Tri_Rieng_Am_Nho_Nhat,Tri_Rieng_Duong_Lon_Nhat,Ty_Le_Am_Tren_Duong (%)
+"Sigmoid (γ = 0.01, coef0 = 0)",0.01,0.0,222,-0.3867,21.4966,1.7987
+"Sigmoid mặc định (γ = 1/32, coef0 = 1)",0.03125,1.0,127,-6.1998,29.8445,20.7738

@@ -1,0 +1,16 @@
+﻿Cau_Hinh,Mo_Hinh,CV_ROC_AUC_Mean,Val_Acc (%),Val_F1_Macro (%),Val_ROC_AUC,Val_Recall_Pos (%),Val_TP_FP_TN_FN
+"Chính (27num, TBW gốc)",K-NN,0.7004,71.88,71.17,0.8047,56.25,18/4/28/14
+"Chính (27num, TBW gốc)",GaussianNB,0.7106,68.75,68.25,0.7148,56.25,18/6/26/14
+"Chính (27num, TBW gốc)",Logistic,0.8476,81.25,81.23,0.8818,78.13,25/5/27/7
+"Chính (27num, TBW gốc)",SVM Linear,0.863,81.25,81.25,0.9141,81.25,26/6/26/6
+"Chính (27num, TBW gốc)",SVM RBF,0.8214,89.06,89.04,0.9307,84.38,27/2/30/5
+Độ nhạy 1 (TBW 3 dòng -> median Train),K-NN,0.6984,71.88,71.17,0.8076,56.25,18/4/28/14
+Độ nhạy 1 (TBW 3 dòng -> median Train),GaussianNB,0.7077,65.63,65.32,0.7158,56.25,18/8/24/14
+Độ nhạy 1 (TBW 3 dòng -> median Train),Logistic,0.8338,81.25,81.18,0.8857,75.0,24/4/28/8
+Độ nhạy 1 (TBW 3 dòng -> median Train),SVM Linear,0.8481,82.81,82.81,0.918,84.38,27/6/26/5
+Độ nhạy 1 (TBW 3 dòng -> median Train),SVM RBF,0.8196,87.5,87.45,0.9307,81.25,26/2/30/6
+Độ nhạy 2 (Chuẩn hóa cả 32 cột),K-NN,0.7266,71.88,71.17,0.8301,56.25,18/4/28/14
+Độ nhạy 2 (Chuẩn hóa cả 32 cột),GaussianNB,0.7105,73.44,72.63,0.7148,56.25,18/3/29/14
+Độ nhạy 2 (Chuẩn hóa cả 32 cột),Logistic,0.8447,81.25,81.23,0.8828,78.13,25/5/27/7
+Độ nhạy 2 (Chuẩn hóa cả 32 cột),SVM Linear,0.8478,81.25,81.25,0.9102,81.25,26/6/26/6
+Độ nhạy 2 (Chuẩn hóa cả 32 cột),SVM RBF,0.8373,84.38,84.36,0.9268,81.25,26/4/28/6

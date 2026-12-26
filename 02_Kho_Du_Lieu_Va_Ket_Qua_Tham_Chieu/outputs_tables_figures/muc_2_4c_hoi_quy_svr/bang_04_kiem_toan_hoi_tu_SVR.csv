@@ -1,0 +1,2 @@
+﻿Max_Iter,Full_Configs_Total,Full_Configs_NonConv,CV_Configs_With_Any_NonConv,CV_Fits_Total,CV_Fits_NonConv,Selected_12_Total,Selected_12_NonConv
+100000,384,26,28,5760,365,12,0

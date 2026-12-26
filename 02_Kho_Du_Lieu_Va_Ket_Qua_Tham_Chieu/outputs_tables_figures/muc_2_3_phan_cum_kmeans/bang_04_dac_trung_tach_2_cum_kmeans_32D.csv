@@ -1,0 +1,33 @@
+﻿Ten_Cot_Goc,Ten_Tieng_Viet,Tam_Cum_0,Tam_Cum_1,Chenh_Lech_Tuyet_Doi
+Muscle Mass (MM),Khối lượng cơ (MM),0.807,-0.792,1.6
+Total Body Water (TBW),Tổng nước cơ thể (TBW),0.79,-0.776,1.566
+Intracellular Water (ICW),Nước nội bào (ICW),0.787,-0.773,1.56
+Height,Chiều cao (cm),0.754,-0.74,1.495
+Extracellular Water (ECW),Nước ngoại bào (ECW),0.736,-0.723,1.459
+Bone Mass (BM),Khối lượng xương (BM),0.734,-0.721,1.455
+Visceral Muscle Area (VMA) (Kg),Khối cơ vùng thân (VMA),0.722,-0.709,1.431
+Hemoglobin (HGB),Hemoglobin (HGB),0.715,-0.701,1.416
+Creatinine,Creatinine,0.593,-0.582,1.174
+Total Body Fat Ratio (TBFR) (%),Tỷ lệ mỡ cơ thể (TBFR),-0.543,0.533,1.077
+Gender,Giới tính (1=Nữ),0.038,0.938,0.9
+Weight,Cân nặng (kg),0.441,-0.433,0.874
+High Density Lipoprotein (HDL),HDL Cholesterol,-0.366,0.359,0.725
+Body Protein Content (Protein) (%),Tỷ lệ đạm cơ thể,0.36,-0.353,0.714
+Visceral Fat Rating (VFR),Chỉ số mỡ nội tạng (VFR),0.355,-0.348,0.703
+Alanin Aminotransferaz (ALT),Men gan ALT,0.339,-0.332,0.671
+Triglyceride,Triglyceride,0.284,-0.278,0.562
+Extracellular Fluid/Total Body Water (ECF/TBW),Tỷ lệ ECF/TBW (%),-0.268,0.263,0.532
+Aspartat Aminotransferaz (AST),Men gan AST,0.26,-0.255,0.515
+Total Fat Content (TFC),Tổng khối lượng mỡ (TFC),-0.193,0.19,0.383
+Visceral Fat Area (VFA),Diện tích mỡ nội tạng (VFA),0.158,-0.155,0.313
+C-Reactive Protein (CRP),Chỉ số viêm CRP,-0.139,0.137,0.276
+Glucose,Đường huyết (Glucose),0.132,-0.13,0.262
+Age,Tuổi,-0.103,0.101,0.204
+Vitamin D,Vitamin D,0.079,-0.077,0.156
+Total Cholesterol (TC),Cholesterol TP (TC),-0.044,0.043,0.087
+Hyperlipidemia,Mỡ máu cao,-0.0,0.05,0.05
+Diabetes Mellitus (DM),Tiểu đường (DM),0.158,0.112,0.046
+Hypothyroidism,Suy giáp,0.006,0.05,0.043
+Alkaline Phosphatase (ALP),Men ALP,-0.017,0.017,0.034
+Coronary Artery Disease (CAD),Bệnh mạch vành (CAD),0.051,0.025,0.026
+Low Density Lipoprotein (LDL),LDL Cholesterol,0.013,-0.013,0.025

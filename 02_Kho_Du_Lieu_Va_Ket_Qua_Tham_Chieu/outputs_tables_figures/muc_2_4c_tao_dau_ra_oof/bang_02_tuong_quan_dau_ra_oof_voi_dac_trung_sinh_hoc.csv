@@ -1,0 +1,16 @@
+﻿Thuoc_Tinh_Goc,Ten_Viet,Spearman_vs_OOF_Prob,Abs_Spearman,p_value,Spearman_vs_NhanGoc
+Vitamin D,Vitamin D,-0.4896,0.4896,8.872957434736664e-17,-0.3575
+C-Reactive Protein (CRP),Chỉ số viêm CRP,0.4555,0.4555,1.819726946366201e-14,0.4836
+Total Body Fat Ratio (TBFR) (%),Tỷ lệ mỡ cơ thể (TBFR),0.326,0.326,1.0041514548196085e-07,0.2423
+Aspartat Aminotransferaz (AST),Men gan AST,-0.2888,0.2888,2.7397931103086874e-06,-0.2627
+Total Fat Content (TFC),Tổng khối lượng mỡ (TFC),0.272,0.272,1.0578816217960253e-05,0.2043
+High Density Lipoprotein (HDL),HDL Cholesterol,0.2529,0.2529,4.393710151114437e-05,0.1607
+Hemoglobin (HGB),Hemoglobin (HGB),-0.2514,0.2514,4.9099186091587356e-05,-0.1655
+Bone Mass (BM),Khối lượng xương (BM),-0.2293,0.2293,0.00022137064340950306,-0.1954
+Visceral Fat Area (VFA),Diện tích mỡ nội tạng (VFA),0.2134,0.2134,0.0006016068728406728,0.165
+Creatinine,Creatinine,-0.2062,0.2062,0.000922862725568454,-0.1484
+Hypothyroidism,Suy giáp,-0.1953,0.1953,0.0017266183996181524,-0.07
+Gender,Giới tính (1=Nữ),0.1888,0.1888,0.0024649936959602503,0.1371
+Body Protein Content (Protein) (%),Tỷ lệ đạm cơ thể,-0.1865,0.1865,0.0027912578378484943,-0.1022
+Coronary Artery Disease (CAD),Bệnh mạch vành (CAD),-0.1742,0.1742,0.005281254681829523,-0.1329
+Extracellular Water (ECW),Nước ngoại bào (ECW),-0.1711,0.1711,0.006170293366035423,-0.1425

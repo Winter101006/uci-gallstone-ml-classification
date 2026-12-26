@@ -1,0 +1,33 @@
+﻿Thuoc_Tinh_Goc,Ten_Viet,Rho_vs_Residual_SVR_Lin,p_Residual,Rho_vs_AbsResidual_SVR_Lin,p_AbsResidual
+Aspartat Aminotransferaz (AST),Men gan AST,0.1941,0.1243,0.4026,0.001
+Extracellular Water (ECW),Nước ngoại bào (ECW),0.1173,0.3559,0.301,0.0156
+Alanin Aminotransferaz (ALT),Men gan ALT,0.0334,0.7935,0.2854,0.0222
+Weight,Cân nặng (kg),-0.0344,0.7875,0.2564,0.0409
+Total Body Water (TBW),Tổng nước cơ thể (TBW),0.115,0.3653,0.2557,0.0414
+High Density Lipoprotein (HDL),HDL Cholesterol,-0.1899,0.1328,-0.2494,0.0469
+Muscle Mass (MM),Khối lượng cơ (MM),0.1024,0.4207,0.2293,0.0684
+Visceral Muscle Area (VMA) (Kg),Khối cơ vùng thân (VMA),0.1373,0.2793,0.2192,0.0817
+Creatinine,Creatinine,0.0483,0.7049,0.2151,0.0878
+Glucose,Đường huyết (Glucose),-0.1806,0.1533,0.2014,0.1106
+Bone Mass (BM),Khối lượng xương (BM),0.2086,0.0982,0.1845,0.1445
+Intracellular Water (ICW),Nước nội bào (ICW),0.0597,0.6393,0.1844,0.1446
+Diabetes Mellitus (DM),Tiểu đường (DM),-0.1468,0.2472,-0.1724,0.1732
+Vitamin D,Vitamin D,0.0474,0.71,0.1694,0.1808
+Visceral Fat Rating (VFR),Chỉ số mỡ nội tạng (VFR),-0.078,0.54,0.1662,0.1893
+Triglyceride,Triglyceride,-0.0052,0.9673,0.162,0.201
+Body Protein Content (Protein) (%),Tỷ lệ đạm cơ thể,0.1718,0.1746,-0.1602,0.206
+Extracellular Fluid/Total Body Water (ECF/TBW),Tỷ lệ ECF/TBW (%),0.0658,0.6052,0.1539,0.2246
+Total Fat Content (TFC),Tổng khối lượng mỡ (TFC),-0.2301,0.0673,0.1296,0.3074
+Coronary Artery Disease (CAD),Bệnh mạch vành (CAD),0.0489,0.7011,-0.1013,0.4256
+Visceral Fat Area (VFA),Diện tích mỡ nội tạng (VFA),-0.262,0.0365,0.0939,0.4607
+Gender,Giới tính (1=Nữ),-0.1142,0.3687,-0.0872,0.4934
+Height,Chiều cao (cm),0.0103,0.9354,0.085,0.5045
+Total Cholesterol (TC),Cholesterol TP (TC),-0.1188,0.35,-0.0825,0.517
+Hemoglobin (HGB),Hemoglobin (HGB),-0.0726,0.5684,0.0668,0.5997
+Age,Tuổi,-0.1983,0.1163,-0.0604,0.6356
+Hypothyroidism,Suy giáp,0.0535,0.6747,-0.0535,0.6747
+Alkaline Phosphatase (ALP),Men ALP,-0.0437,0.7317,-0.0524,0.6807
+Total Body Fat Ratio (TBFR) (%),Tỷ lệ mỡ cơ thể (TBFR),-0.1961,0.1205,0.0424,0.7397
+C-Reactive Protein (CRP),Chỉ số viêm CRP,-0.2645,0.0347,0.0225,0.8602
+Low Density Lipoprotein (LDL),LDL Cholesterol,-0.0215,0.8664,0.0008,0.9951
+Hyperlipidemia,Mỡ máu cao,0.0,1.0,0.0,1.0

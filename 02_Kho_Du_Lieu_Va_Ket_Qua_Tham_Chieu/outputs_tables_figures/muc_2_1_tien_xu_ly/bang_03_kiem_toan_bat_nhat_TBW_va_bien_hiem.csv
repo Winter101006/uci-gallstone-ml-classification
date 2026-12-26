@@ -1,0 +1,12 @@
+﻿Loai_Kiem_Toan,Chi_So_Python_0based,Dong_Excel_Thuc_Te,Gallstone_Status,Gender,TBW,ECW,ICW,Chenh_Lech_TBW_tru_ECW_ICW,Xu_Ly_Chinh,Xu_Ly_Do_Nhay
+TBW biên (=1.0 L),60,62,0,0,49.2,18.7,29.5,1.0,Giữ nguyên giá trị đo gốc (gắn cờ kiểm toán),Giữ nguyên (lệch nhỏ mức làm tròn 1.0 L)
+TBW bất nhất lớn (>1.0 L),168,170,1,1,45.4,14.0,16.7,14.7,Giữ nguyên giá trị đo gốc (gắn cờ kiểm toán),Gán NaN 4 cột nước & điền median trong từng fold Train
+TBW bất nhất lớn (>1.0 L),178,180,1,0,13.0,18.5,57.1,-62.6,Giữ nguyên giá trị đo gốc (gắn cờ kiểm toán),Gán NaN 4 cột nước & điền median trong từng fold Train
+TBW bất nhất lớn (>1.0 L),300,302,1,1,35.9,12.1,13.8,10.0,Giữ nguyên giá trị đo gốc (gắn cờ kiểm toán),Gán NaN 4 cột nước & điền median trong từng fold Train
+Obesity (%) lỗi nhập liệu,239,241,1,1,,,,1954.0,Đã loại toàn bộ cột Obesity (%) khỏi 32 biến,Đã loại
+BMI lệch >0.5 (3 dòng) | Comorbidity lệch (41/319 dòng),-1,-1,-1,-1,,,,,Đã loại cả BMI và Comorbidity khỏi 32 biến,Đã loại
+MM thấp đáng kiểm tra nguồn,205,207,1,1,,,,4.7,Giữ nguyên; gắn cờ kiểm tra đơn vị/nhập liệu,Giữ nguyên
+Triglyceride thấp đáng kiểm tra nguồn,127,129,0,1,,,,1.39,Giữ nguyên; gắn cờ kiểm tra đơn vị/nhập liệu,Giữ nguyên
+HDL cao cực trị đáng kiểm tra nguồn,318,320,1,1,,,,273.0,Giữ nguyên; gắn cờ kiểm tra đơn vị/nhập liệu,Giữ nguyên
+CRP = 0 (94/161 mã 0; 31/158 mã 1),-1,-1,-1,-1,,,,0.0,"Giữ nguyên; kiểm tra quy ước ghi nhận 0, không quy là thiếu",—
+"LM + TBFR lệch 100% (7 dòng > 0.5, r = -0.9941)",116,118,0,1,,,,13.26,Đã loại LM (gần cộng tuyến với TBFR),—

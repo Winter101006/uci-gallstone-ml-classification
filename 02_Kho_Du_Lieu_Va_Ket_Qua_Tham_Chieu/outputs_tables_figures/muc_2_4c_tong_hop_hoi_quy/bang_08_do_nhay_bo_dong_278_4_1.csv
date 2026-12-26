@@ -1,0 +1,7 @@
+﻿Tap_Kiem_Tra,N,Mo_Hinh,R2,RMSE,MAE,RT_Acc (%),RT_ROC_AUC
+Đầy đủ 64 dòng (4:1),64,Logistic refit (nguồn),—,—,—,81.25,0.8818
+Đầy đủ 64 dòng (4:1),64,SVR Linear (32D),0.778,0.1655,0.1316,84.38,0.9219
+Đầy đủ 64 dòng (4:1),64,SVR RBF (32D),0.7191,0.1862,0.133,81.25,0.9316
+Bỏ chỉ số 278 (63 dòng),63,Logistic refit (nguồn),—,—,—,82.54,0.9103
+Bỏ chỉ số 278 (63 dòng),63,SVR Linear (32D),0.8125,0.1509,0.1248,84.13,0.9214
+Bỏ chỉ số 278 (63 dòng),63,SVR RBF (32D),0.7919,0.159,0.1225,80.95,0.9294

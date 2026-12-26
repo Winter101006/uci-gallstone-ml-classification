@@ -1,0 +1,16 @@
+﻿Mo_Hinh,Khong_Gian,NestedCV_AUC_Mean,NestedCV_AUC_Std,NestedCV_Acc_Mean (%),NestedCV_Acc_Std (%),NestedCV_F1Macro_Mean (%)
+K-NN,raw,0.7294,0.0892,62.69,7.05,60.82
+K-NN,pca,0.7181,0.0936,65.51,6.62,64.8
+K-NN,kpca,0.6932,0.0732,65.81,6.19,65.38
+GaussianNB,raw,0.7236,0.0644,64.9,6.24,63.93
+GaussianNB,pca,0.7653,0.0748,66.46,4.14,64.28
+GaussianNB,kpca,0.7796,0.0832,69.26,7.52,68.57
+Logistic,raw,0.8854,0.032,79.33,6.0,79.22
+Logistic,pca,0.8192,0.0755,78.36,6.09,78.19
+Logistic,kpca,0.7936,0.0885,71.46,9.39,71.26
+SVM Linear,raw,0.891,0.0371,80.88,5.17,80.67
+SVM Linear,pca,0.823,0.0703,77.1,4.11,76.85
+SVM Linear,kpca,0.7899,0.0853,71.14,8.02,70.91
+SVM RBF,raw,0.875,0.0434,79.0,5.37,78.74
+SVM RBF,pca,0.8013,0.0545,76.49,4.31,76.32
+SVM RBF,kpca,0.8048,0.0795,76.16,6.72,75.97

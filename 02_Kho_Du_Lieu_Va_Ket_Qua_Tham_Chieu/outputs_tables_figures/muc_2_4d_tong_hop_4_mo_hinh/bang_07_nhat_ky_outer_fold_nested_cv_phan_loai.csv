@@ -1,0 +1,76 @@
+﻿Mo_Hinh,Khong_Gian,Outer_Fold,So_Chieu_Chon,KPCA_Kernel_Chon,Sieu_Tham_So_Inner,Outer_AUC,Outer_Acc (%)
+K-NN,raw,1,32,none,"{'K': 15, 'weights': 'distance'}",0.5963,57.81
+K-NN,raw,2,32,none,"{'K': 21, 'weights': 'distance'}",0.873,76.56
+K-NN,raw,3,32,none,"{'K': 11, 'weights': 'distance'}",0.7021,60.94
+K-NN,raw,4,32,none,"{'K': 15, 'weights': 'distance'}",0.7217,57.81
+K-NN,raw,5,32,none,"{'K': 21, 'weights': 'distance'}",0.754,60.32
+K-NN,pca,1,10,none,"{'K': 15, 'weights': 'uniform'}",0.564,54.69
+K-NN,pca,2,10,none,"{'K': 15, 'weights': 'distance'}",0.8477,73.44
+K-NN,pca,3,10,none,"{'K': 15, 'weights': 'distance'}",0.7705,67.19
+K-NN,pca,4,10,none,"{'K': 15, 'weights': 'uniform'}",0.6948,70.31
+K-NN,pca,5,10,none,"{'K': 21, 'weights': 'distance'}",0.7137,61.9
+K-NN,kpca,1,10,rbf,"{'K': 15, 'weights': 'distance'}",0.6022,57.81
+K-NN,kpca,2,10,cosine,"{'K': 21, 'weights': 'distance'}",0.7891,71.88
+K-NN,kpca,3,10,rbf,"{'K': 15, 'weights': 'distance'}",0.7305,70.31
+K-NN,kpca,4,10,rbf,"{'K': 15, 'weights': 'distance'}",0.7314,70.31
+K-NN,kpca,5,10,cosine,"{'K': 7, 'weights': 'distance'}",0.6129,58.73
+GaussianNB,raw,1,32,none,{'var_smoothing': 0.0001},0.6188,53.13
+GaussianNB,raw,2,32,none,{'var_smoothing': 0.01},0.7695,68.75
+GaussianNB,raw,3,32,none,{'var_smoothing': 1.0},0.708,64.06
+GaussianNB,raw,4,32,none,{'var_smoothing': 0.0001},0.7129,70.31
+GaussianNB,raw,5,32,none,{'var_smoothing': 0.0001},0.809,68.25
+GaussianNB,pca,1,10,none,{'var_smoothing': 0.1},0.652,60.94
+GaussianNB,pca,2,10,none,{'var_smoothing': 0.1},0.8623,73.44
+GaussianNB,pca,3,10,none,{'var_smoothing': 0.1},0.832,67.19
+GaussianNB,pca,4,10,none,{'var_smoothing': 0.1},0.7441,64.06
+GaussianNB,pca,5,10,none,{'var_smoothing': 0.1},0.7359,66.67
+GaussianNB,kpca,1,10,cosine,{'var_smoothing': 0.1},0.6755,57.81
+GaussianNB,kpca,2,10,cosine,{'var_smoothing': 0.1},0.8906,78.13
+GaussianNB,kpca,3,10,cosine,{'var_smoothing': 0.1},0.8574,75.0
+GaussianNB,kpca,4,10,cosine,{'var_smoothing': 0.1},0.7666,71.88
+GaussianNB,kpca,5,10,cosine,{'var_smoothing': 0.01},0.7077,63.49
+Logistic,raw,1,32,none,{'C': 10.0},0.8416,68.75
+Logistic,raw,2,32,none,{'C': 10.0},0.9375,85.94
+Logistic,raw,3,32,none,{'C': 10.0},0.8945,79.69
+Logistic,raw,4,32,none,{'C': 10.0},0.8652,78.13
+Logistic,raw,5,32,none,{'C': 1.0},0.8881,84.13
+Logistic,pca,1,10,none,{'C': 1.0},0.7077,70.31
+Logistic,pca,2,10,none,{'C': 10.0},0.9102,82.81
+Logistic,pca,3,10,none,{'C': 0.5},0.8945,87.5
+Logistic,pca,4,10,none,{'C': 10.0},0.8096,76.56
+Logistic,pca,5,10,none,{'C': 1.0},0.7742,74.6
+Logistic,kpca,1,10,rbf,{'C': 10.0},0.6598,57.81
+Logistic,kpca,2,10,cosine,{'C': 10.0},0.8965,81.25
+Logistic,kpca,3,10,cosine,{'C': 10.0},0.8779,82.81
+Logistic,kpca,4,10,cosine,{'C': 10.0},0.7998,68.75
+Logistic,kpca,5,10,cosine,{'C': 10.0},0.7339,66.67
+SVM Linear,raw,1,32,none,{'C': 1.0},0.828,73.44
+SVM Linear,raw,2,32,none,{'C': 1.0},0.9395,89.06
+SVM Linear,raw,3,32,none,{'C': 1.0},0.9062,78.13
+SVM Linear,raw,4,32,none,{'C': 1.0},0.9033,82.81
+SVM Linear,raw,5,32,none,{'C': 10.0},0.878,80.95
+SVM Linear,pca,1,10,none,{'C': 1.0},0.7263,75.0
+SVM Linear,pca,2,10,none,{'C': 10.0},0.9082,81.25
+SVM Linear,pca,3,10,none,{'C': 1.0},0.8984,82.81
+SVM Linear,pca,4,10,none,{'C': 10.0},0.8037,73.44
+SVM Linear,pca,5,10,none,{'C': 10.0},0.7782,73.02
+SVM Linear,kpca,1,10,rbf,{'C': 10.0},0.6608,60.94
+SVM Linear,kpca,2,10,cosine,{'C': 10.0},0.8809,79.69
+SVM Linear,kpca,3,10,cosine,{'C': 10.0},0.8789,81.25
+SVM Linear,kpca,4,10,cosine,{'C': 10.0},0.7979,68.75
+SVM Linear,kpca,5,10,cosine,{'C': 10.0},0.7308,65.08
+SVM RBF,raw,1,32,none,"{'C': 100.0, 'gamma': 0.001}",0.8182,73.44
+SVM RBF,raw,2,32,none,"{'C': 100.0, 'gamma': 0.001}",0.9482,89.06
+SVM RBF,raw,3,32,none,"{'C': 100.0, 'gamma': 0.001}",0.8916,76.56
+SVM RBF,raw,4,32,none,"{'C': 100.0, 'gamma': 0.001}",0.8613,76.56
+SVM RBF,raw,5,32,none,"{'C': 100.0, 'gamma': 0.001}",0.8558,79.37
+SVM RBF,pca,1,10,none,"{'C': 100.0, 'gamma': 0.001}",0.7116,68.75
+SVM RBF,pca,2,10,none,"{'C': 10.0, 'gamma': 0.01}",0.8418,81.25
+SVM RBF,pca,3,10,none,"{'C': 10.0, 'gamma': 0.01}",0.8701,79.69
+SVM RBF,pca,4,10,none,"{'C': 100.0, 'gamma': 0.001}",0.8027,76.56
+SVM RBF,pca,5,10,none,"{'C': 100.0, 'gamma': 0.001}",0.7802,76.19
+SVM RBF,kpca,1,10,rbf,"{'C': 100.0, 'gamma': 0.1}",0.6931,68.75
+SVM RBF,kpca,2,10,cosine,"{'C': 100.0, 'gamma': 0.1}",0.8896,79.69
+SVM RBF,kpca,3,10,rbf,"{'C': 100.0, 'gamma': 0.1}",0.8984,87.5
+SVM RBF,kpca,4,10,rbf,"{'C': 100.0, 'gamma': 0.1}",0.793,73.44
+SVM RBF,kpca,5,10,cosine,"{'C': 100.0, 'gamma': 0.1}",0.75,71.43

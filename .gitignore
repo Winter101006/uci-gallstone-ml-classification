@@ -1,0 +1,25 @@
+# Tài liệu học tập & video cá nhân (không đưa lên GitHub)
+04_Tai_Lieu_Hoc_Tap_NotebookLM/
+
+# Các script trong 03_ chỉ dùng tạo tài liệu học tập, video & web cá nhân
+03_Tai_Lieu_Tao_Bao_Cao_Va_Slide/build_learning_videos_ck.py
+03_Tai_Lieu_Tao_Bao_Cao_Va_Slide/build_motion_videos_v2_ck.py
+03_Tai_Lieu_Tao_Bao_Cao_Va_Slide/build_notebooklm_pack_ck.py
+03_Tai_Lieu_Tao_Bao_Cao_Va_Slide/build_study_web_ck.py
+03_Tai_Lieu_Tao_Bao_Cao_Va_Slide/video_scripts_huan_ck.py
+03_Tai_Lieu_Tao_Bao_Cao_Va_Slide/video_storyboard_v2_ck.py
+03_Tai_Lieu_Tao_Bao_Cao_Va_Slide/video_storyboard_v2_a.py
+03_Tai_Lieu_Tao_Bao_Cao_Va_Slide/video_storyboard_v2_b.py
+03_Tai_Lieu_Tao_Bao_Cao_Va_Slide/web_study_client.py
+
+# Gói nén cũ ở thư mục gốc (tránh đẩy bản zip chưa cập nhật)
+/01_Bai_Lam_Chinh_Thuc_Nop_GV_Va_Nhom.zip
+
+# Tệp tạm / bộ nhớ đệm Python, Typst, Jupyter & hệ điều hành
+__pycache__/
+*.py[cod]
+*$py.class
+*.typ
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

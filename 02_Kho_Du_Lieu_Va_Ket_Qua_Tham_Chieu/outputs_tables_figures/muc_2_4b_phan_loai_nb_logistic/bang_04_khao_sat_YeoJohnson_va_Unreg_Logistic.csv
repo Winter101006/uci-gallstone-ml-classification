@@ -1,0 +1,7 @@
+﻿Mo_Hinh,Ty_Le,Khong_Gian,Sieu_Tham_So,CV_ROC_AUC_Mean,CV_ROC_AUC_Std,Norm_W,Val_Acc (%),Val_ROC_AUC,Val_F1_Macro (%),Ghi_Chu
+GaussianNB (Yeo-Johnson 6 xét nghiệm),4:1,raw_yj,vs=1e-03,0.7801,0.083,,71.88,0.791,71.43,Chỉ biến đổi 6 xét nghiệm lệch phải (giữ nguyên 5 biến nhị phân) trong Pipeline
+Logistic (Không điều chuẩn C=inf),4:1,raw,C=inf,,,15.2,79.69,0.8574,79.64,"Train=83.9%, ||w||=15.2, warning=False (quasi-separation do Hyperlipidemia)"
+GaussianNB (Yeo-Johnson 6 xét nghiệm),7:3,raw_yj,vs=5e-02,0.7472,0.0826,,65.63,0.7891,65.62,Chỉ biến đổi 6 xét nghiệm lệch phải (giữ nguyên 5 biến nhị phân) trong Pipeline
+Logistic (Không điều chuẩn C=inf),7:3,raw,C=inf,,,21.62,87.5,0.8976,87.49,"Train=86.5%, ||w||=21.6, warning=False (quasi-separation do Hyperlipidemia)"
+GaussianNB (Yeo-Johnson 6 xét nghiệm),6:4,raw_yj,vs=1e-01,0.7782,0.082,,58.59,0.7184,58.57,Chỉ biến đổi 6 xét nghiệm lệch phải (giữ nguyên 5 biến nhị phân) trong Pipeline
+Logistic (Không điều chuẩn C=inf),6:4,raw,C=inf,,,24.89,87.5,0.8967,87.45,"Train=88.0%, ||w||=24.9, warning=False (quasi-separation do Hyperlipidemia)"
