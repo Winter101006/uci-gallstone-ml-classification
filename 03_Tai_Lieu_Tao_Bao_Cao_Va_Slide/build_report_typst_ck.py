@@ -908,7 +908,7 @@ def build_all(d):
   #v(1.2cm)
   #text(size: 13.5pt)[ĐẠI HỌC QUỐC GIA HÀ NỘI] \\
   #v(4pt)#text(size: 13.5pt, weight: "bold")[TRƯỜNG ĐẠI HỌC KHOA HỌC TỰ NHIÊN] \\
-  #v(2.3cm)#image("/03_Tai_Lieu_Tao_Bao_Cao_Va_Slide/assets/hus_logo.png", width: 3.2cm)
+  #v(2.3cm)#image("/03_Tai_Lieu_Tao_Bao_Cao_Va_Slide/assets/hus_logo.svg", width: 3.2cm)
   #v(3.0cm)#text(size: 13.5pt, weight: "bold")[BÁO CÁO BÀI TẬP LỚN] \\
   #v(0.8cm)#set par(justify: false, leading: 0.60em)
   #text(size: 21.5pt, weight: "bold")[Phân loại tình trạng sỏi túi mật]

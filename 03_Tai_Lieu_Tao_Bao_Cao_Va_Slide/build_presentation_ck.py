@@ -1686,7 +1686,7 @@ def make_pdf(slides):
   rect(width: 0.08cm, height: 100%, fill: rgb("{HEX_GOLD}")),
   pad(left: 1.7cm, right: 1.7cm, top: 0.85cm, bottom: 0.60cm)[
     #grid(columns: (1.7cm, 1fr, 7.5cm), column-gutter: 0.3cm, align: horizon,
-      image("/03_Tai_Lieu_Tao_Bao_Cao_Va_Slide/assets/hus_logo.png", width: 1.35cm),
+      image("/03_Tai_Lieu_Tao_Bao_Cao_Va_Slide/assets/hus_logo.svg", width: 1.35cm),
       [
         #text(font: "Segoe UI", size: 9.8pt, fill: rgb("{HEX_SLATE}"))[ĐẠI HỌC QUỐC GIA HÀ NỘI] \\
         #v(2pt)
